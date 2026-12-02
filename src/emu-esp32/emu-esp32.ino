@@ -22,7 +22,7 @@ void setup() {
     M5Cardputer.begin(cfg);
     
     // 240 x 135
-    M5Cardputer.Display.setRotation(1); // Landscape
+    M5Cardputer.Display.setRotation(0); // Landscape
     M5Cardputer.Display.fillScreen( BLACK );
     M5Cardputer.Display.setCursor( 5, 5 );
     M5Cardputer.Display.setTextColor( BLUE );
